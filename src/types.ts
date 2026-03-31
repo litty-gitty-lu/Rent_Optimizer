@@ -1,7 +1,8 @@
 export interface Room {
-  id: string;
-  name: string;
+   id: String;
+  name: String;
   sqFt: number;
+  cap?: number;
 }
 
 export interface SplitOption {
@@ -10,3 +11,4 @@ export interface SplitOption {
   description: string;
   costs: Record<string, number>;
 }
+
