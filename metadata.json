@@ -1,0 +1,5 @@
+{
+  "name": "Rent Split Optimizer",
+  "description": "A tool to calculate and visualize fair rent distribution based on square footage with custom caps and hybrid weighting options.",
+  "requestFramePermissions": []
+}
