@@ -1,6 +1,6 @@
 export interface Room {
-   id: String;
-  name: String;
+  id: string;
+  name: string;
   sqFt: number;
   cap?: number;
 }
